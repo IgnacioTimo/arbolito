@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
-  "archivo": "Arbolito-1.6.1.apk",
-  "novedades": "Desde ahora la app avisa sola cuando hay una versión nueva."
+  "version": "1.6.2",
+  "archivo": "Arbolito-1.6.2.apk",
+  "novedades": "- Tocá la mascota para ir a su menú y el árbol para volver al suyo.\n- La cámara sigue a la mascota si está paseando del otro lado del árbol."
 }
