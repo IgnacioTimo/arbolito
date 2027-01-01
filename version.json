@@ -1,6 +1,6 @@
 {
- "version": "1.10",
- "archivo": "Arbolito-1.10.apk",
- "sha256": "a21c045bdbb26e53a35fc880c59ffd640653629f766422828d669d0c4a5b390d",
- "novedades": "Fotos y videos de 24 horas en el chat, stickers, y cámara directa.\n\nReacciones a las notitas y fotos colgadas.\n\nVerano, otoño e invierno.\n\nAjustes ordenados, la música no se corta y todo lo que se mandan viaja con doble cifrado. Para eso actualicen los dos."
+ "version": "1.10.1",
+ "archivo": "Arbolito-1.10.1.apk",
+ "sha256": "dc7da0386a688d20d2d6004689c6e1d3dc676e8965d8fb528e4a6e0e06830e3a",
+ "novedades": "Lluvia, truenos con rayos y nieve, ahora con sonido.\n\nLa mascota da más vueltas con sol, duerme después de las 12 y se guarda cuando llueve o nieva. Los truenos la asustan.\n\nLos menúes de abajo se cierran deslizando.\n\nEl celular avisa cuando hay una versión nueva."
 }
