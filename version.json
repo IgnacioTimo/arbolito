@@ -1,6 +1,6 @@
 {
- "version": "1.9",
- "archivo": "Arbolito-1.9.apk",
- "sha256": "b696c728bbbc6f820a98e62baefb2a6c9271574ea4300d5219e965ad5e477fb4",
- "novedades": "Álbum con fotos y notitas, por páginas y por fecha. En el árbol duran 24 horas, salvo las que marquen para siempre.\nAvisos al instante (se activan una sola vez).\nTemáticas en las fechas especiales, y una fecha de ustedes.\nLogros que piden una foto, y un calendario para ver cada día.\nLa mascota habla, hay música, viento y hojas, con su volumen en Ajustes.\nActualizar ya no se queda trabado."
+ "version": "1.9.1",
+ "archivo": "Arbolito-1.9.1.apk",
+ "sha256": "e729829b9697c2abd2d02bc8fe7e890453dfe22a7bae49f2eb58974b2289779f",
+ "novedades": "Música nueva: \"Vereda\", con una versión de día y otra de noche.\n\nSi venís de la 1.8: álbum de fotos y notitas, avisos al instante, temáticas en las fechas especiales, logros con foto y la mascota habla."
 }
