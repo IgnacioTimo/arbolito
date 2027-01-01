@@ -1,6 +1,6 @@
 {
- "version": "1.10.1",
- "archivo": "Arbolito-1.10.1.apk",
- "sha256": "dc7da0386a688d20d2d6004689c6e1d3dc676e8965d8fb528e4a6e0e06830e3a",
- "novedades": "Lluvia, truenos con rayos y nieve, ahora con sonido.\n\nLa mascota da más vueltas con sol, duerme después de las 12 y se guarda cuando llueve o nieva. Los truenos la asustan.\n\nLos menúes de abajo se cierran deslizando.\n\nEl celular avisa cuando hay una versión nueva."
+ "version": "1.10.2",
+ "archivo": "Arbolito-1.10.2.apk",
+ "sha256": "9093584dece0daa4dd510a4c292c661cfa95cc678436aafa2ced98fe16456212",
+ "novedades": "Anda más rápido en celulares viejos y gasta menos batería.\n\nEl tarro de comida se ve lleno cuando le das de comer, y la mascota tiene otro con agua.\n\nEl cielo llega hasta arriba de todo: el sol, las nubes y la lluvia se ven detrás de la hora y la batería."
 }
