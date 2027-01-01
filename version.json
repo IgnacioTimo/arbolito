@@ -1,5 +1,6 @@
 {
-  "version": "1.8",
-  "archivo": "Arbolito-1.8.apk",
-  "novedades": "- El chat suma cifrado poscuántico. Se activa cuando actualizan los dos.\n- \"Quitar de este celular\" ahora avisa que se borra el chat."
+ "version": "1.9",
+ "archivo": "Arbolito-1.9.apk",
+ "sha256": "b696c728bbbc6f820a98e62baefb2a6c9271574ea4300d5219e965ad5e477fb4",
+ "novedades": "Álbum con fotos y notitas, por páginas y por fecha. En el árbol duran 24 horas, salvo las que marquen para siempre.\nAvisos al instante (se activan una sola vez).\nTemáticas en las fechas especiales, y una fecha de ustedes.\nLogros que piden una foto, y un calendario para ver cada día.\nLa mascota habla, hay música, viento y hojas, con su volumen en Ajustes.\nActualizar ya no se queda trabado."
 }
