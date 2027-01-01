@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
-  "archivo": "Arbolito-1.7.apk",
-  "novedades": "- Logros por los días que riegan los dos: 5 días, 1 mes, 3 meses y más. Están en Días.\n- Chat privado, cifrado de punta a punta.\n- Notificación cuando hay un cartelito o un mensaje nuevo."
+  "version": "1.8",
+  "archivo": "Arbolito-1.8.apk",
+  "novedades": "- El chat suma cifrado poscuántico. Se activa cuando actualizan los dos.\n- \"Quitar de este celular\" ahora avisa que se borra el chat."
 }
