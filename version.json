@@ -1,6 +1,6 @@
 {
- "version": "1.9.1",
- "archivo": "Arbolito-1.9.1.apk",
- "sha256": "e729829b9697c2abd2d02bc8fe7e890453dfe22a7bae49f2eb58974b2289779f",
- "novedades": "Música nueva: \"Vereda\", con una versión de día y otra de noche.\n\nSi venís de la 1.8: álbum de fotos y notitas, avisos al instante, temáticas en las fechas especiales, logros con foto y la mascota habla."
+ "version": "1.9.2",
+ "archivo": "Arbolito-1.9.2.apk",
+ "sha256": "c3220cbd0ff9a37de4dc0ca0aff6abee2439758ce3e5d6a281b51ae1be384eb0",
+ "novedades": "Arregla que la app se cerraba al abrirla.\n\nSi venís de la 1.8: álbum de fotos y notitas, avisos al instante, temáticas en las fechas especiales, logros con foto, música y la mascota habla."
 }
