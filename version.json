@@ -1,6 +1,6 @@
 {
- "version": "1.9.2",
- "archivo": "Arbolito-1.9.2.apk",
- "sha256": "c3220cbd0ff9a37de4dc0ca0aff6abee2439758ce3e5d6a281b51ae1be384eb0",
- "novedades": "Arregla que la app se cerraba al abrirla.\n\nSi venís de la 1.8: álbum de fotos y notitas, avisos al instante, temáticas en las fechas especiales, logros con foto, música y la mascota habla."
+ "version": "1.10",
+ "archivo": "Arbolito-1.10.apk",
+ "sha256": "a21c045bdbb26e53a35fc880c59ffd640653629f766422828d669d0c4a5b390d",
+ "novedades": "Fotos y videos de 24 horas en el chat, stickers, y cámara directa.\n\nReacciones a las notitas y fotos colgadas.\n\nVerano, otoño e invierno.\n\nAjustes ordenados, la música no se corta y todo lo que se mandan viaja con doble cifrado. Para eso actualicen los dos."
 }
